@@ -75,8 +75,9 @@ const pokeSlot = data.readBigUInt64LE(POKE_SLOT_OFFSET);
 
 if (age === 0n) throw new Error("oracle holds no value yet");
 
-// val carries DECIMALS fixed-point precision.
-const price = Number(val) / 10 ** DECIMALS;
+// Format exactly for display; retain val as bigint for calculations.
+const scale = 10n ** BigInt(DECIMALS);
+const price = `${val / scale}.${(val % scale).toString().padStart(DECIMALS, "0")}`;
 ```
 
 Check `age` against your own staleness threshold before using `val`. A router with `age === 0` has never been pulled from its consumer yet.
