@@ -38,7 +38,6 @@ Alternatively, you can also find here the addresses organized by chains:
 | Chronicle_SPY_USD_1    | [0x0f7fee62ea2d257f5e793BdC9f96F808955fBfF9](https://testnet.bscscan.com/address/0x0f7fee62ea2d257f5e793BdC9f96F808955fBfF9)
 | Chronicle_NFLX_USD_1    | [0x3EA98B144054C571458f3B7082AF5aD836E6eD78](https://testnet.bscscan.com/address/0x3EA98B144054C571458f3B7082AF5aD836E6eD78)
 | Chronicle_CBBTC_USD_1    | [0xfea0D719C4fEc01F0faba6a836a7a2138F45CAdE](https://testnet.bscscan.com/address/0xfea0D719C4fEc01F0faba6a836a7a2138F45CAdE)
-| Chronicle_ALUSD_USD_1    | [0x38ca560AA1E3AE532133eD55eee3249b43d67372](https://testnet.bscscan.com/address/0x38ca560AA1E3AE532133eD55eee3249b43d67372)
 | Chronicle_WEETH_USD_1    | [0x44697150881e59CbfA6daf8B339D1A40D4F5A5Ff](https://testnet.bscscan.com/address/0x44697150881e59CbfA6daf8B339D1A40D4F5A5Ff)
 | Chronicle_USDT_USD_1    | [0x5cd1B50a3Bd7777e06FD1F7c4Fe99d9257cd6235](https://testnet.bscscan.com/address/0x5cd1B50a3Bd7777e06FD1F7c4Fe99d9257cd6235)
 | Chronicle_AGUAUSDCGC_USD_1    | [0x751C0145bEb8c7e47F14A055d234354142b4CB75](https://testnet.bscscan.com/address/0x751C0145bEb8c7e47F14A055d234354142b4CB75)
@@ -69,7 +68,6 @@ Alternatively, you can also find here the addresses organized by chains:
 | Chronicle_BTC_USD_1    | [0x5BDbDAD222b275437a205fA308A1b101f4f02342](https://testnet.bscscan.com/address/0x5BDbDAD222b275437a205fA308A1b101f4f02342)
 | Chronicle_SPK_USD_1    | [0x984b1a7e0a5F099253fb9B53A3eC114067dD3dCc](https://testnet.bscscan.com/address/0x984b1a7e0a5F099253fb9B53A3eC114067dD3dCc)
 | Chronicle_WSRUSD_USD_1    | [0xde1e79660D53FEfF6Cb71D2E0C036f13D0122552](https://testnet.bscscan.com/address/0xde1e79660D53FEfF6Cb71D2E0C036f13D0122552)
-| Chronicle_ALETH_ETH_1    | [0x764B6f36642AC4a4fC711f899F3dbCb98Cd4AF4b](https://testnet.bscscan.com/address/0x764B6f36642AC4a4fC711f899F3dbCb98Cd4AF4b)
 </details>
 
 <details>
@@ -106,7 +104,6 @@ Alternatively, you can also find here the addresses organized by chains:
 | Chronicle_SPY_USD_1    | [0x2b2925d6e6C122D40e107167F661C9D3720f174C](https://zksync-sepolia.blockscout.com/address/0x2b2925d6e6C122D40e107167F661C9D3720f174C)
 | Chronicle_NFLX_USD_1    | [0x70F6Eefcb209766684c575e36486C1926cBb669F](https://zksync-sepolia.blockscout.com/address/0x70F6Eefcb209766684c575e36486C1926cBb669F)
 | Chronicle_CBBTC_USD_1    | [0x0Bf313b67A41E4c764B8f1B1F811AfaE53B13221](https://zksync-sepolia.blockscout.com/address/0x0Bf313b67A41E4c764B8f1B1F811AfaE53B13221)
-| Chronicle_ALUSD_USD_1    | [0x4f59bd600a059a90E7f6bc9f417Fb35287C54686](https://zksync-sepolia.blockscout.com/address/0x4f59bd600a059a90E7f6bc9f417Fb35287C54686)
 | Chronicle_SNX_USD_1    | [0x5912D288bDB918f931516041Ecd8a72fD1563A39](https://zksync-sepolia.blockscout.com/address/0x5912D288bDB918f931516041Ecd8a72fD1563A39)
 | Chronicle_WEETH_USD_1    | [0xF70400532178F588Ee9C413e50241D049b6E1E94](https://zksync-sepolia.blockscout.com/address/0xF70400532178F588Ee9C413e50241D049b6E1E94)
 | Chronicle_CRV_USD_1    | [0x5A91677DCd79d578E5963B64Ef3E963Beb626F14](https://zksync-sepolia.blockscout.com/address/0x5A91677DCd79d578E5963B64Ef3E963Beb626F14)
@@ -192,7 +189,6 @@ Alternatively, you can also find here the addresses organized by chains:
 | Chronicle_NFLX_USD_1    | [0x3d17eA3EFAD23D56A7643DaEF1DCe2a555c486E7](https://sepolia.uniscan.xyz/address/0x3d17eA3EFAD23D56A7643DaEF1DCe2a555c486E7)
 | Chronicle_STONE_USD_1    | [0x11D25F0CBE619Bf6C83C6B8C3eaD0f6ba84993de](https://sepolia.uniscan.xyz/address/0x11D25F0CBE619Bf6C83C6B8C3eaD0f6ba84993de)
 | Chronicle_CBBTC_USD_1    | [0x3F7aFfEcFF6eB003Aef8c67Bf513dDa7807e01Ca](https://sepolia.uniscan.xyz/address/0x3F7aFfEcFF6eB003Aef8c67Bf513dDa7807e01Ca)
-| Chronicle_ALUSD_USD_1    | [0xe3719873C6Fe9D157fD41F739817c4B388e653F3](https://sepolia.uniscan.xyz/address/0xe3719873C6Fe9D157fD41F739817c4B388e653F3)
 | Chronicle_SNX_USD_1    | [0x28eA7C321B15B97242C920a777cA80254C0CB234](https://sepolia.uniscan.xyz/address/0x28eA7C321B15B97242C920a777cA80254C0CB234)
 | Chronicle_WEETH_USD_1    | [0x31281720029fe2d955042B621feF316fF2a561fb](https://sepolia.uniscan.xyz/address/0x31281720029fe2d955042B621feF316fF2a561fb)
 | Chronicle_CRV_USD_1    | [0xd9E423aDc77b4033d41b5aaC10aED01d68F04872](https://sepolia.uniscan.xyz/address/0xd9E423aDc77b4033d41b5aaC10aED01d68F04872)
@@ -246,7 +242,6 @@ Alternatively, you can also find here the addresses organized by chains:
 | Chronicle_ETH_BTC_1    | [0xCD8f9A8EF5E3570468EF91D3Bd826A8eE6DF5fe1](https://sepolia.uniscan.xyz/address/0xCD8f9A8EF5E3570468EF91D3Bd826A8eE6DF5fe1)
 | Chronicle_SPK_USD_1    | [0x134dE2c22B0b1B4f089f818102021C9Ac908b4A9](https://sepolia.uniscan.xyz/address/0x134dE2c22B0b1B4f089f818102021C9Ac908b4A9)
 | Chronicle_WSRUSD_USD_1    | [0x858E041f7Bc392939B25348e0A79a1628Dc91F2c](https://sepolia.uniscan.xyz/address/0x858E041f7Bc392939B25348e0A79a1628Dc91F2c)
-| Chronicle_ALETH_ETH_1    | [0x7E8cAC40d6Fe0DdBa5506e020B8a001C3aD2814F](https://sepolia.uniscan.xyz/address/0x7E8cAC40d6Fe0DdBa5506e020B8a001C3aD2814F)
 | Chronicle_WSTETHfundamental_ETH_1    | [0xceA2e57a94Ab00ec1F7B394E08CF2680A80a01cf](https://sepolia.uniscan.xyz/address/0xceA2e57a94Ab00ec1F7B394E08CF2680A80a01cf)
 </details>
 
@@ -291,7 +286,6 @@ Alternatively, you can also find here the addresses organized by chains:
 | Chronicle_NFLX_USD_1    | [0x8046AC42F42DA297d86392DD1220AB49acD41adE](https://sepolia.mantlescan.xyz/address/0x8046AC42F42DA297d86392DD1220AB49acD41adE)
 | Chronicle_STONE_USD_1    | [0xE7ca30562ce7117377788bb001A4B3039aB52484](https://sepolia.mantlescan.xyz/address/0xE7ca30562ce7117377788bb001A4B3039aB52484)
 | Chronicle_CBBTC_USD_1    | [0x44b736dF4391b3c6Ec5375e4209981bf305E8c4D](https://sepolia.mantlescan.xyz/address/0x44b736dF4391b3c6Ec5375e4209981bf305E8c4D)
-| Chronicle_ALUSD_USD_1    | [0xE3b7DbAf8AC393b3280b46975fD3dBD81EE1A1cB](https://sepolia.mantlescan.xyz/address/0xE3b7DbAf8AC393b3280b46975fD3dBD81EE1A1cB)
 | Chronicle_SNX_USD_1    | [0x571D76C07385B4685ffB33A48687D902190DB0e3](https://sepolia.mantlescan.xyz/address/0x571D76C07385B4685ffB33A48687D902190DB0e3)
 | Chronicle_WEETH_USD_1    | [0x336540dcEa59bb4c27C5132dDda183891720e504](https://sepolia.mantlescan.xyz/address/0x336540dcEa59bb4c27C5132dDda183891720e504)
 | Chronicle_CRV_USD_1    | [0x376B34E9C3e759abd4F0F82484a4274D1d336aa5](https://sepolia.mantlescan.xyz/address/0x376B34E9C3e759abd4F0F82484a4274D1d336aa5)
@@ -343,7 +337,6 @@ Alternatively, you can also find here the addresses organized by chains:
 | Chronicle_ETH_BTC_1    | [0x175C045e8E2C0065dDe783ddFFFDE2A37a250E58](https://sepolia.mantlescan.xyz/address/0x175C045e8E2C0065dDe783ddFFFDE2A37a250E58)
 | Chronicle_SPK_USD_1    | [0x38106AAb3c9caA62052dCbd178E614449F1Ac53E](https://sepolia.mantlescan.xyz/address/0x38106AAb3c9caA62052dCbd178E614449F1Ac53E)
 | Chronicle_WSRUSD_USD_1    | [0x9F6c2cE3942f9155a95eE3CDD0E2E086cF5df894](https://sepolia.mantlescan.xyz/address/0x9F6c2cE3942f9155a95eE3CDD0E2E086cF5df894)
-| Chronicle_ALETH_ETH_1    | [0xEcCA661a0b74791A723D2893C5CB852CE0e59cdc](https://sepolia.mantlescan.xyz/address/0xEcCA661a0b74791A723D2893C5CB852CE0e59cdc)
 </details>
 
 <details>
@@ -372,7 +365,6 @@ Alternatively, you can also find here the addresses organized by chains:
 | Chronicle_SUSDS_USD_1    | [0x812Aab12D9C323678C78d7EC6Aa76F4bc86f623a](https://testnet.plasmascan.to//address/0x812Aab12D9C323678C78d7EC6Aa76F4bc86f623a)
 | Chronicle_SPY_USD_1    | [0xeDB775DeB88406D2F924ce40028dD5C3D9Eb4af3](https://testnet.plasmascan.to//address/0xeDB775DeB88406D2F924ce40028dD5C3D9Eb4af3)
 | Chronicle_NFLX_USD_1    | [0x5378Daa4e749A076d20a131d9dc9449B635F0022](https://testnet.plasmascan.to//address/0x5378Daa4e749A076d20a131d9dc9449B635F0022)
-| Chronicle_ALUSD_USD_1    | [0x77F65086bf2A09afF71B89d3797B9Ff28Fe0762c](https://testnet.plasmascan.to//address/0x77F65086bf2A09afF71B89d3797B9Ff28Fe0762c)
 | Chronicle_WEETH_USD_1    | [0x847A305548462557945088c97074524d1Fe9d563](https://testnet.plasmascan.to//address/0x847A305548462557945088c97074524d1Fe9d563)
 | Chronicle_USDT_USD_1    | [0x83D794F01A3eDBdD92ae2f2EcC8e56b41eD7777c](https://testnet.plasmascan.to//address/0x83D794F01A3eDBdD92ae2f2EcC8e56b41eD7777c)
 | Chronicle_AGUAUSDCGC_USD_1    | [0x46105D4e9DB178888E1122cFD5e4543A659e2dd8](https://testnet.plasmascan.to//address/0x46105D4e9DB178888E1122cFD5e4543A659e2dd8)
@@ -408,7 +400,6 @@ Alternatively, you can also find here the addresses organized by chains:
 | Chronicle_BTC_USD_1    | [0xECd09Ce60c069384D6B91656A841097F1181A59e](https://testnet.plasmascan.to//address/0xECd09Ce60c069384D6B91656A841097F1181A59e)
 | Chronicle_SPK_USD_1    | [0x1aDeF5d386C62C3835df3C933dBd3C02c4797F40](https://testnet.plasmascan.to//address/0x1aDeF5d386C62C3835df3C933dBd3C02c4797F40)
 | Chronicle_WSRUSD_USD_1    | [0x57d25C68987bE4cA21898fBD2baE9A989dfC30D1](https://testnet.plasmascan.to//address/0x57d25C68987bE4cA21898fBD2baE9A989dfC30D1)
-| Chronicle_ALETH_ETH_1    | [0x3c7b39C11D3E374886785B6EECc009737D4655B2](https://testnet.plasmascan.to//address/0x3c7b39C11D3E374886785B6EECc009737D4655B2)
 </details>
 
 <details>
@@ -446,7 +437,6 @@ Alternatively, you can also find here the addresses organized by chains:
 | Chronicle_NFLX_USD_1    | [0x07F78F6F610e7539fDd1aBB8cEeC8499faBb7E7e](https://testnet.monadscan.com/address/0x07F78F6F610e7539fDd1aBB8cEeC8499faBb7E7e)
 | Chronicle_STONE_USD_1    | [0x66DBEbc6003ad69077914539056074763898Aa25](https://testnet.monadscan.com/address/0x66DBEbc6003ad69077914539056074763898Aa25)
 | Chronicle_CBBTC_USD_1    | [0xd16B84A27c3Aa17a8b138Fd0bB08d1b388536324](https://testnet.monadscan.com/address/0xd16B84A27c3Aa17a8b138Fd0bB08d1b388536324)
-| Chronicle_ALUSD_USD_1    | [0xd38117e2bAa37001Bb0849e878570E2035b3E1c9](https://testnet.monadscan.com/address/0xd38117e2bAa37001Bb0849e878570E2035b3E1c9)
 | Chronicle_WEETH_USD_1    | [0x01d8597Ec6540E693e9f2eD1CF30ec2B05d34C30](https://testnet.monadscan.com/address/0x01d8597Ec6540E693e9f2eD1CF30ec2B05d34C30)
 | Chronicle_USDT_USD_1    | [0x4c3a3b8758bc5b4791d97450fa9Ad91De01Fcc65](https://testnet.monadscan.com/address/0x4c3a3b8758bc5b4791d97450fa9Ad91De01Fcc65)
 | Chronicle_AGUAUSDCGC_USD_1    | [0xACF2686b593d84aa6beB137De97989376d988337](https://testnet.monadscan.com/address/0xACF2686b593d84aa6beB137De97989376d988337)
@@ -489,7 +479,6 @@ Alternatively, you can also find here the addresses organized by chains:
 | Chronicle_MON_USD_1    | [0x9408937F6B19F15C2bc1aCDf9F6fA9d07211D1E7](https://testnet.monadscan.com/address/0x9408937F6B19F15C2bc1aCDf9F6fA9d07211D1E7)
 | Chronicle_SPK_USD_1    | [0x3b9Bec920A86ee744E3FfC96147ba32201b248Dd](https://testnet.monadscan.com/address/0x3b9Bec920A86ee744E3FfC96147ba32201b248Dd)
 | Chronicle_WSRUSD_USD_1    | [0x53c02C627f72E8497410154aE93d535b6CcBAB58](https://testnet.monadscan.com/address/0x53c02C627f72E8497410154aE93d535b6CcBAB58)
-| Chronicle_ALETH_ETH_1    | [0x2E6D4F1fa8dFd8e32E8f38798B71f8147Bc6B95f](https://testnet.monadscan.com/address/0x2E6D4F1fa8dFd8e32E8f38798B71f8147Bc6B95f)
 </details>
 
 <details>
@@ -511,7 +500,6 @@ Alternatively, you can also find here the addresses organized by chains:
 | Chronicle_SUSDS_USD_1    | [0x9ea95956997d7926Eab6Ad2702F0fF87454d3c6e](https://explore.moderato.tempo.xyz/address/0x9ea95956997d7926Eab6Ad2702F0fF87454d3c6e)
 | Chronicle_SRUSDE_USD_1    | [0xF30464D32A1d12Eb6B0161aC2CF1a5190164116d](https://explore.moderato.tempo.xyz/address/0xF30464D32A1d12Eb6B0161aC2CF1a5190164116d)
 | Chronicle_SUSDE_USDE_1    | [0x9970113B9cB799366276eB5D70F2432F9D10ce8d](https://explore.moderato.tempo.xyz/address/0x9970113B9cB799366276eB5D70F2432F9D10ce8d)
-| Chronicle_ALUSD_USD_1    | [0x75105378eD5af47199D28a45088be2f2A7D5bd84](https://explore.moderato.tempo.xyz/address/0x75105378eD5af47199D28a45088be2f2A7D5bd84)
 | Chronicle_WEETH_USD_1    | [0x462E8C045C6440c55E94B275b639C3E12fdF3d69](https://explore.moderato.tempo.xyz/address/0x462E8C045C6440c55E94B275b639C3E12fdF3d69)
 | Chronicle_USDT_USD_1    | [0x6A49f735E00AF5a25D16187BE7657c7923eD408E](https://explore.moderato.tempo.xyz/address/0x6A49f735E00AF5a25D16187BE7657c7923eD408E)
 | Chronicle_LIDO_LST_2DAYS_1    | [0xe393F89B118aC5E152A1104CD31c6A34F5FfFD9c](https://explore.moderato.tempo.xyz/address/0xe393F89B118aC5E152A1104CD31c6A34F5FfFD9c)
@@ -532,7 +520,6 @@ Alternatively, you can also find here the addresses organized by chains:
 | Chronicle_BTC_USD_1    | [0x1Fb325AaD4beB3082123406964b7F3F7a4309908](https://explore.moderato.tempo.xyz/address/0x1Fb325AaD4beB3082123406964b7F3F7a4309908)
 | Chronicle_SPK_USD_1    | [0x9Dc4f4615fE879BC1eae59e98c5836F9389c1eF5](https://explore.moderato.tempo.xyz/address/0x9Dc4f4615fE879BC1eae59e98c5836F9389c1eF5)
 | Chronicle_WSRUSD_USD_1    | [0x5cDDe9dCA39fcAea09F20afFDd24a1bfCd89222C](https://explore.moderato.tempo.xyz/address/0x5cDDe9dCA39fcAea09F20afFDd24a1bfCd89222C)
-| Chronicle_ALETH_ETH_1    | [0xc3BdD63aB9C671e8a9D9Ed8E06292596Bb73b49b](https://explore.moderato.tempo.xyz/address/0xc3BdD63aB9C671e8a9D9Ed8E06292596Bb73b49b)
 | Chronicle_USDT0_USD_1    | [0x55E74BC0858574c4f48d7c65e12F83F9C6160Dfe](https://explore.moderato.tempo.xyz/address/0x55E74BC0858574c4f48d7c65e12F83F9C6160Dfe)
 </details>
 
@@ -562,7 +549,6 @@ Alternatively, you can also find here the addresses organized by chains:
 | Chronicle_SUSDS_USD_1    | [0xfD100E74d5A3592F34c42371d37f55274A33cB3F](https://testnet.snowscan.xyz/address/0xfD100E74d5A3592F34c42371d37f55274A33cB3F)
 | Chronicle_SPY_USD_1    | [0xf5eFEDE7091a51f47fdc5a31909518A0c18a33Ed](https://testnet.snowscan.xyz/address/0xf5eFEDE7091a51f47fdc5a31909518A0c18a33Ed)
 | Chronicle_NFLX_USD_1    | [0x47A282981dbC5190c7F5987e691f42B17a7b32b9](https://testnet.snowscan.xyz/address/0x47A282981dbC5190c7F5987e691f42B17a7b32b9)
-| Chronicle_ALUSD_USD_1    | [0x2cC176292055FAc3E55222A1B71dcf6e626f8072](https://testnet.snowscan.xyz/address/0x2cC176292055FAc3E55222A1B71dcf6e626f8072)
 | Chronicle_WEETH_USD_1    | [0x7dcE07B1070C82637861b5f4732805CFCf511f91](https://testnet.snowscan.xyz/address/0x7dcE07B1070C82637861b5f4732805CFCf511f91)
 | Chronicle_USDT_USD_1    | [0xAE97d00e2F0F2aD5708603B57517797a72889791](https://testnet.snowscan.xyz/address/0xAE97d00e2F0F2aD5708603B57517797a72889791)
 | Chronicle_AGUAUSDCGC_USD_1    | [0x14e603B5522A1BaCE00aBa2cAe7FdC7FD6F02690](https://testnet.snowscan.xyz/address/0x14e603B5522A1BaCE00aBa2cAe7FdC7FD6F02690)
@@ -596,7 +582,6 @@ Alternatively, you can also find here the addresses organized by chains:
 | Chronicle_WBTC_USD_1    | [0xF7042674fB22552C2838012e4AE8b0a8bc7f38bD](https://testnet.snowscan.xyz/address/0xF7042674fB22552C2838012e4AE8b0a8bc7f38bD)
 | Chronicle_SPK_USD_1    | [0x198d000973e389183a78C5394F0DB4E1FE6C4307](https://testnet.snowscan.xyz/address/0x198d000973e389183a78C5394F0DB4E1FE6C4307)
 | Chronicle_WSRUSD_USD_1    | [0x90c148F13c1A2f5a1aCc6125504E7cf809099546](https://testnet.snowscan.xyz/address/0x90c148F13c1A2f5a1aCc6125504E7cf809099546)
-| Chronicle_ALETH_ETH_1    | [0xBDf9EEefFeeCb54299Ff670c2eF9224eeD0A1b0F](https://testnet.snowscan.xyz/address/0xBDf9EEefFeeCb54299Ff670c2eF9224eeD0A1b0F)
 </details>
 
 <details>
@@ -626,7 +611,6 @@ Alternatively, you can also find here the addresses organized by chains:
 | Chronicle_SUSDS_USD_1    | [0xa79b5C10Ff7F8c5b64298241Cf279Dd02798E004](https://sepolia.lineascan.build/address/0xa79b5C10Ff7F8c5b64298241Cf279Dd02798E004)
 | Chronicle_SPY_USD_1    | [0x48f2c4015ece61F9800FC81dcde9d483820447Ee](https://sepolia.lineascan.build/address/0x48f2c4015ece61F9800FC81dcde9d483820447Ee)
 | Chronicle_NFLX_USD_1    | [0xEc347a9FD68A10db04ecC6C51BCe6B501c4ba26e](https://sepolia.lineascan.build/address/0xEc347a9FD68A10db04ecC6C51BCe6B501c4ba26e)
-| Chronicle_ALUSD_USD_1    | [0xa2DaFdCe5B113aBED66F0579c96FB62adDcaE274](https://sepolia.lineascan.build/address/0xa2DaFdCe5B113aBED66F0579c96FB62adDcaE274)
 | Chronicle_WEETH_USD_1    | [0xBA9E40f475C693274DCB544a925fB7014ED1fBec](https://sepolia.lineascan.build/address/0xBA9E40f475C693274DCB544a925fB7014ED1fBec)
 | Chronicle_USDT_USD_1    | [0x06B3ca0E8f065f91d8d4aBE94Fdb5b0E47dD8c64](https://sepolia.lineascan.build/address/0x06B3ca0E8f065f91d8d4aBE94Fdb5b0E47dD8c64)
 | Chronicle_AGUAUSDCGC_USD_1    | [0x372B3093e26Fb75d1D1102399C0Df8F17f0e4fD2](https://sepolia.lineascan.build/address/0x372B3093e26Fb75d1D1102399C0Df8F17f0e4fD2)
@@ -660,7 +644,6 @@ Alternatively, you can also find here the addresses organized by chains:
 | Chronicle_BTC_USD_1    | [0x36a2E70563A3046FAd5a687b0f6128C095AeA788](https://sepolia.lineascan.build/address/0x36a2E70563A3046FAd5a687b0f6128C095AeA788)
 | Chronicle_SPK_USD_1    | [0x37C08F205E5601A62Cb48f57BeEB20adca63BdA1](https://sepolia.lineascan.build/address/0x37C08F205E5601A62Cb48f57BeEB20adca63BdA1)
 | Chronicle_WSRUSD_USD_1    | [0x355efBfDB6347B4238d07a29000Bf1e9C7A6DE0A](https://sepolia.lineascan.build/address/0x355efBfDB6347B4238d07a29000Bf1e9C7A6DE0A)
-| Chronicle_ALETH_ETH_1    | [0x3cef4147a5319aB77C0302E1452DfD235D8550ce](https://sepolia.lineascan.build/address/0x3cef4147a5319aB77C0302E1452DfD235D8550ce)
 </details>
 
 <details>
@@ -703,7 +686,6 @@ Alternatively, you can also find here the addresses organized by chains:
 | Chronicle_NFLX_USD_1    | [0x9A7778fE932B22C5146b024FBEc48430392C17e6](https://bepolia.beratrail.io//address/0x9A7778fE932B22C5146b024FBEc48430392C17e6)
 | Chronicle_STONE_USD_1    | [0x3A324B8604f8520725096f1a1c82Cb2CF9e78B41](https://bepolia.beratrail.io//address/0x3A324B8604f8520725096f1a1c82Cb2CF9e78B41)
 | Chronicle_CBBTC_USD_1    | [0x3067a804e35F6E60895A69D9F957257fcfc02c73](https://bepolia.beratrail.io//address/0x3067a804e35F6E60895A69D9F957257fcfc02c73)
-| Chronicle_ALUSD_USD_1    | [0xA7BcfA8e8FEc106D2c5A5fF76b925FE992cAD4ac](https://bepolia.beratrail.io//address/0xA7BcfA8e8FEc106D2c5A5fF76b925FE992cAD4ac)
 | Chronicle_SNX_USD_1    | [0x02d2b7A4e623270B3E101A975AE4B9EFB58F7ba9](https://bepolia.beratrail.io//address/0x02d2b7A4e623270B3E101A975AE4B9EFB58F7ba9)
 | Chronicle_WEETH_USD_1    | [0x4c02da38C2a06236769B6A5543CD8AC96c8c7034](https://bepolia.beratrail.io//address/0x4c02da38C2a06236769B6A5543CD8AC96c8c7034)
 | Chronicle_CRV_USD_1    | [0x76dcf20838017005A6D270CE32E81B0048845AcB](https://bepolia.beratrail.io//address/0x76dcf20838017005A6D270CE32E81B0048845AcB)
@@ -761,7 +743,6 @@ Alternatively, you can also find here the addresses organized by chains:
 | Chronicle_ETH_BTC_1    | [0x983Fd2121Dc136b5A05F69F298d40Eb52518D208](https://bepolia.beratrail.io//address/0x983Fd2121Dc136b5A05F69F298d40Eb52518D208)
 | Chronicle_SPK_USD_1    | [0x5460ff4e4087a28315C661B49f133DaAcDcE7b3d](https://bepolia.beratrail.io//address/0x5460ff4e4087a28315C661B49f133DaAcDcE7b3d)
 | Chronicle_WSRUSD_USD_1    | [0x02a0eA9F5000472D764293bC77622be6C6Cbc2f0](https://bepolia.beratrail.io//address/0x02a0eA9F5000472D764293bC77622be6C6Cbc2f0)
-| Chronicle_ALETH_ETH_1    | [0x50BE70E41657DEfD765818d51608D64dDD5FC406](https://bepolia.beratrail.io//address/0x50BE70E41657DEfD765818d51608D64dDD5FC406)
 </details>
 
 <details>
@@ -803,7 +784,6 @@ Alternatively, you can also find here the addresses organized by chains:
 | Chronicle_NFLX_USD_1    | [0x5eCc8b903eE98523873CccE801D02eb219e879F8](https://sepolia.basescan.org/address/0x5eCc8b903eE98523873CccE801D02eb219e879F8)
 | Chronicle_STONE_USD_1    | [0x721b0D38bCC7B7A9666DA0f5D8CB5A581d067537](https://sepolia.basescan.org/address/0x721b0D38bCC7B7A9666DA0f5D8CB5A581d067537)
 | Chronicle_CBBTC_USD_1    | [0xCd1181bD1768611a3BFEe40Cbb2c3Cd79cb6e17c](https://sepolia.basescan.org/address/0xCd1181bD1768611a3BFEe40Cbb2c3Cd79cb6e17c)
-| Chronicle_ALUSD_USD_1    | [0xBA6E59610CE7855f1EdB1f29aA4C6AA5c1e4Ee04](https://sepolia.basescan.org/address/0xBA6E59610CE7855f1EdB1f29aA4C6AA5c1e4Ee04)
 | Chronicle_SNX_USD_1    | [0x277F78F39b9Dc73dF3723BAcD40f8658f8a1A633](https://sepolia.basescan.org/address/0x277F78F39b9Dc73dF3723BAcD40f8658f8a1A633)
 | Chronicle_WEETH_USD_1    | [0x5Ac68D6a07034D7294A35d431a8a41aA316795D2](https://sepolia.basescan.org/address/0x5Ac68D6a07034D7294A35d431a8a41aA316795D2)
 | Chronicle_CRV_USD_1    | [0x241D171f243e65170dDaad4C42EDeFe55a834E2D](https://sepolia.basescan.org/address/0x241D171f243e65170dDaad4C42EDeFe55a834E2D)
@@ -856,7 +836,6 @@ Alternatively, you can also find here the addresses organized by chains:
 | Chronicle_ETH_BTC_1    | [0xEB656424e16a8092592a74e6CD93cFd212204495](https://sepolia.basescan.org/address/0xEB656424e16a8092592a74e6CD93cFd212204495)
 | Chronicle_SPK_USD_1    | [0xF808aDaF48d3616b6Ff370782C184AD38C6985E1](https://sepolia.basescan.org/address/0xF808aDaF48d3616b6Ff370782C184AD38C6985E1)
 | Chronicle_WSRUSD_USD_1    | [0xed6cB709375f1FDd93A0245D64660F4ff60bb4dc](https://sepolia.basescan.org/address/0xed6cB709375f1FDd93A0245D64660F4ff60bb4dc)
-| Chronicle_ALETH_ETH_1    | [0x9Dd97FcD918871A4B39F6745c44791ba785fF6e0](https://sepolia.basescan.org/address/0x9Dd97FcD918871A4B39F6745c44791ba785fF6e0)
 </details>
 
 <details>
@@ -899,7 +878,6 @@ Alternatively, you can also find here the addresses organized by chains:
 | Chronicle_NFLX_USD_1    | [0xCd11FcEC6359bDE17F1f9c1C929a40E10f430a76](https://testnet-explorer.plume.org/address/0xCd11FcEC6359bDE17F1f9c1C929a40E10f430a76)
 | Chronicle_STONE_USD_1    | [0x4696Aa015EBbba4B15aD786Dd58e010499A46317](https://testnet-explorer.plume.org/address/0x4696Aa015EBbba4B15aD786Dd58e010499A46317)
 | Chronicle_CBBTC_USD_1    | [0x7951eF08e565FBDbF57e27aDD016CA6458BA05f6](https://testnet-explorer.plume.org/address/0x7951eF08e565FBDbF57e27aDD016CA6458BA05f6)
-| Chronicle_ALUSD_USD_1    | [0xaDFF1A6Ffcbcf3B172B57e89D77fd0a620caeB7b](https://testnet-explorer.plume.org/address/0xaDFF1A6Ffcbcf3B172B57e89D77fd0a620caeB7b)
 | Chronicle_SNX_USD_1    | [0xBE3e6173E4B2bEcc32226b98e7Eb1e79de9E37Fe](https://testnet-explorer.plume.org/address/0xBE3e6173E4B2bEcc32226b98e7Eb1e79de9E37Fe)
 | Chronicle_WEETH_USD_1    | [0x7e8058D5A2a1E3e9C7D17DB887dea03E58c228bA](https://testnet-explorer.plume.org/address/0x7e8058D5A2a1E3e9C7D17DB887dea03E58c228bA)
 | Chronicle_CRV_USD_1    | [0x78Aa573a8a5f195108C996761A8eB7148497E376](https://testnet-explorer.plume.org/address/0x78Aa573a8a5f195108C996761A8eB7148497E376)
@@ -956,7 +934,6 @@ Alternatively, you can also find here the addresses organized by chains:
 | Chronicle_ETH_BTC_1    | [0xAEe3E87BD61f2419Db38bF41919b3DDa05beed30](https://testnet-explorer.plume.org/address/0xAEe3E87BD61f2419Db38bF41919b3DDa05beed30)
 | Chronicle_SPK_USD_1    | [0xB052398cDB2248483F32A1e9EEBe17097144e1f1](https://testnet-explorer.plume.org/address/0xB052398cDB2248483F32A1e9EEBe17097144e1f1)
 | Chronicle_WSRUSD_USD_1    | [0x152598809FB59db55cA76f89a192Fb23555531D8](https://testnet-explorer.plume.org/address/0x152598809FB59db55cA76f89a192Fb23555531D8)
-| Chronicle_ALETH_ETH_1    | [0x58Ccb8aA3Ea4F65F698B60b4c745b806be0135BF](https://testnet-explorer.plume.org/address/0x58Ccb8aA3Ea4F65F698B60b4c745b806be0135BF)
 </details>
 
 <details>
@@ -999,7 +976,6 @@ Alternatively, you can also find here the addresses organized by chains:
 | Chronicle_NFLX_USD_1    | [0xafE6C6149A87cC83Fe65C573382bDa149790C921](https://sepolia.arbiscan.io/address/0xafE6C6149A87cC83Fe65C573382bDa149790C921)
 | Chronicle_STONE_USD_1    | [0xaB370cf48f04653fC8Bb22076e61cFCF66F49290](https://sepolia.arbiscan.io/address/0xaB370cf48f04653fC8Bb22076e61cFCF66F49290)
 | Chronicle_CBBTC_USD_1    | [0x2bFf331aC184FCDD5eDaBDc5BD241dC39F92EBc8](https://sepolia.arbiscan.io/address/0x2bFf331aC184FCDD5eDaBDc5BD241dC39F92EBc8)
-| Chronicle_ALUSD_USD_1    | [0x0e07b3c01CFeAD7b7CBCDe9912D996eA6400859E](https://sepolia.arbiscan.io/address/0x0e07b3c01CFeAD7b7CBCDe9912D996eA6400859E)
 | Chronicle_SNX_USD_1    | [0xB6aA4b36c79805CA0db5C9736c12eAb23ac54770](https://sepolia.arbiscan.io/address/0xB6aA4b36c79805CA0db5C9736c12eAb23ac54770)
 | Chronicle_WEETH_USD_1    | [0xbEbDa4113F4933Eb603a4A0d11Bf27EEadc848B6](https://sepolia.arbiscan.io/address/0xbEbDa4113F4933Eb603a4A0d11Bf27EEadc848B6)
 | Chronicle_CRV_USD_1    | [0x62ECebCA021681aC116582f10668d96D4723D9C9](https://sepolia.arbiscan.io/address/0x62ECebCA021681aC116582f10668d96D4723D9C9)
@@ -1053,7 +1029,6 @@ Alternatively, you can also find here the addresses organized by chains:
 | Chronicle_ETH_BTC_1    | [0xf8aF8339e85F7b958027E5109bD87D3E46BF7d78](https://sepolia.arbiscan.io/address/0xf8aF8339e85F7b958027E5109bD87D3E46BF7d78)
 | Chronicle_SPK_USD_1    | [0x9DB57b5441c66648680Cab955F1B0AA3AD1429eb](https://sepolia.arbiscan.io/address/0x9DB57b5441c66648680Cab955F1B0AA3AD1429eb)
 | Chronicle_WSRUSD_USD_1    | [0xAecc7923fBD54DeB7a26854CE1cB88441B47c502](https://sepolia.arbiscan.io/address/0xAecc7923fBD54DeB7a26854CE1cB88441B47c502)
-| Chronicle_ALETH_ETH_1    | [0x93D5eC4A8fe5551e47089327B86B692C832f8C8a](https://sepolia.arbiscan.io/address/0x93D5eC4A8fe5551e47089327B86B692C832f8C8a)
 </details>
 
 <details>
@@ -1086,7 +1061,6 @@ Alternatively, you can also find here the addresses organized by chains:
 | Chronicle_CIRBTC_USD_1    | [0x791CdfE4251B55D89081a45A1cbBEA521767097d](https://testnet.arcscan.app/address/0x791CdfE4251B55D89081a45A1cbBEA521767097d)
 | Chronicle_NFLX_USD_1    | [0xf55cd0343462156caC016BF51A3983b4865c19A8](https://testnet.arcscan.app/address/0xf55cd0343462156caC016BF51A3983b4865c19A8)
 | Chronicle_CBBTC_USD_1    | [0x5802De4c7c767A7F050e416303a173b575cb219a](https://testnet.arcscan.app/address/0x5802De4c7c767A7F050e416303a173b575cb219a)
-| Chronicle_ALUSD_USD_1    | [0x3C3d585e9181b14E168BC66DE39988Cb98B70E08](https://testnet.arcscan.app/address/0x3C3d585e9181b14E168BC66DE39988Cb98B70E08)
 | Chronicle_WEETH_USD_1    | [0x85b824B1001866e5f7270F281AE3047813B08B24](https://testnet.arcscan.app/address/0x85b824B1001866e5f7270F281AE3047813B08B24)
 | Chronicle_USDT_USD_1    | [0x672004e02D68fDeB6b682bA28501f47E7eA67BBa](https://testnet.arcscan.app/address/0x672004e02D68fDeB6b682bA28501f47E7eA67BBa)
 | Chronicle_AGUAUSDCGC_USD_1    | [0x6DE4FFE88D05cDeFf11aC3A1155eded0580CC72A](https://testnet.arcscan.app/address/0x6DE4FFE88D05cDeFf11aC3A1155eded0580CC72A)
@@ -1117,7 +1091,6 @@ Alternatively, you can also find here the addresses organized by chains:
 | Chronicle_BTC_USD_1    | [0x3B163627A781559B4C3877522A930F16183432D4](https://testnet.arcscan.app/address/0x3B163627A781559B4C3877522A930F16183432D4)
 | Chronicle_SPK_USD_1    | [0xb52d061F24f988d14CbAd6FcA720c75f6dA70836](https://testnet.arcscan.app/address/0xb52d061F24f988d14CbAd6FcA720c75f6dA70836)
 | Chronicle_WSRUSD_USD_1    | [0x43a60c4C8cad960803395a5650119e61F915f7bc](https://testnet.arcscan.app/address/0x43a60c4C8cad960803395a5650119e61F915f7bc)
-| Chronicle_ALETH_ETH_1    | [0x31a88656d75CA3a7425f6A75B29194C4De079a8C](https://testnet.arcscan.app/address/0x31a88656d75CA3a7425f6A75B29194C4De079a8C)
 </details>
 
 <details>
@@ -1172,7 +1145,6 @@ Alternatively, you can also find here the addresses organized by chains:
 | Chronicle_V_USD_4    | [0xF04A4e287Baf477AF01e2789332eA4168080cb49](https://sepolia.etherscan.io/address/0xF04A4e287Baf477AF01e2789332eA4168080cb49)
 | Chronicle_CBBTC_USD_1    | [0xe4f05C62c09a3ec000a3f3895eFD2Ec9a1A11742](https://sepolia.etherscan.io/address/0xe4f05C62c09a3ec000a3f3895eFD2Ec9a1A11742)
 | Chronicle_GNO_USD_3    | [0x9C9e56AE479f82bcF229F2200420106C93C0A24e](https://sepolia.etherscan.io/address/0x9C9e56AE479f82bcF229F2200420106C93C0A24e)
-| Chronicle_ALUSD_USD_1    | [0x8348D3E283D0c520CF21315E7bE09bC725eA6d28](https://sepolia.etherscan.io/address/0x8348D3E283D0c520CF21315E7bE09bC725eA6d28)
 | Chronicle_WEETH_USD_1    | [0x57ca873A4619332A16a7E6B48dE61ACe0eeF16d7](https://sepolia.etherscan.io/address/0x57ca873A4619332A16a7E6B48dE61ACe0eeF16d7)
 | Chronicle_AGUAUSDCGC_USD_1    | [0x7626a348B1ceF76A4000E5083De3E79BFe338123](https://sepolia.etherscan.io/address/0x7626a348B1ceF76A4000E5083De3E79BFe338123)
 | Chronicle_OP_USD_3    | [0x1Be54a524226fc44565747FE221157f4cAE71B80](https://sepolia.etherscan.io/address/0x1Be54a524226fc44565747FE221157f4cAE71B80)
@@ -1213,7 +1185,6 @@ Alternatively, you can also find here the addresses organized by chains:
 | Chronicle_ETH_USD_3    | [0xdd6D76262Fd7BdDe428dcfCd94386EbAe0151603](https://sepolia.etherscan.io/address/0xdd6D76262Fd7BdDe428dcfCd94386EbAe0151603)
 | Chronicle_SPK_USD_1    | [0x63890924a913026aDF32d5FD8729e3bA26a58895](https://sepolia.etherscan.io/address/0x63890924a913026aDF32d5FD8729e3bA26a58895)
 | Chronicle_WSRUSD_USD_1    | [0x2236663c9662768F9eAC9DA8c79687AC286D74C3](https://sepolia.etherscan.io/address/0x2236663c9662768F9eAC9DA8c79687AC286D74C3)
-| Chronicle_ALETH_ETH_1    | [0x8A1362c3EC3A98EF3a8b4E5AcD1df2638845EAE6](https://sepolia.etherscan.io/address/0x8A1362c3EC3A98EF3a8b4E5AcD1df2638845EAE6)
 </details>
 
 <details>
@@ -1256,7 +1227,6 @@ Alternatively, you can also find here the addresses organized by chains:
 | Chronicle_NFLX_USD_1    | [0x67735f694579f152ad2745b4a5d01D54CC9096Aa](https://sepolia-optimism.etherscan.io/address/0x67735f694579f152ad2745b4a5d01D54CC9096Aa)
 | Chronicle_STONE_USD_1    | [0xAc03b3c4d1919F7175342DC43bc883F86C77Fa17](https://sepolia-optimism.etherscan.io/address/0xAc03b3c4d1919F7175342DC43bc883F86C77Fa17)
 | Chronicle_CBBTC_USD_1    | [0x1b5935C5c87477157279Fb6290149dee8fbE89d0](https://sepolia-optimism.etherscan.io/address/0x1b5935C5c87477157279Fb6290149dee8fbE89d0)
-| Chronicle_ALUSD_USD_1    | [0xB9498f7bD8fb3f56DDaad10cA4dfe8176c621038](https://sepolia-optimism.etherscan.io/address/0xB9498f7bD8fb3f56DDaad10cA4dfe8176c621038)
 | Chronicle_SNX_USD_1    | [0xD20f1eC72bA46b6126F96c5a91b6D3372242cE98](https://sepolia-optimism.etherscan.io/address/0xD20f1eC72bA46b6126F96c5a91b6D3372242cE98)
 | Chronicle_WEETH_USD_1    | [0x2a46F3bAFE59794d49F89880F384a6575Bd50D68](https://sepolia-optimism.etherscan.io/address/0x2a46F3bAFE59794d49F89880F384a6575Bd50D68)
 | Chronicle_CRV_USD_1    | [0xf29a932ae56bB96CcACF8d1f2Da9028B01c8F030](https://sepolia-optimism.etherscan.io/address/0xf29a932ae56bB96CcACF8d1f2Da9028B01c8F030)
@@ -1308,5 +1278,4 @@ Alternatively, you can also find here the addresses organized by chains:
 | Chronicle_ETH_BTC_1    | [0x1804969b296E89C1ddB1712fA99816446956637e](https://sepolia-optimism.etherscan.io/address/0x1804969b296E89C1ddB1712fA99816446956637e)
 | Chronicle_SPK_USD_1    | [0xe187893BFf314c80e8B5a62086cf8d36cF649953](https://sepolia-optimism.etherscan.io/address/0xe187893BFf314c80e8B5a62086cf8d36cF649953)
 | Chronicle_WSRUSD_USD_1    | [0x6847188B322D8B268655e9680A9193f02974a22D](https://sepolia-optimism.etherscan.io/address/0x6847188B322D8B268655e9680A9193f02974a22D)
-| Chronicle_ALETH_ETH_1    | [0x2C186EbB56E9dfCF9471ba5F83A6eD9cD79abc3d](https://sepolia-optimism.etherscan.io/address/0x2C186EbB56E9dfCF9471ba5F83A6eD9cD79abc3d)
 </details>
