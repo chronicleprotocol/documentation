@@ -112,9 +112,15 @@ The General module outlines the asset's key attributes and traditional finance i
 
 ## Service Ecosystem
 
-The Service Ecosystem module identifies the entities that make up the asset's tokenization infrastructure, along with its traditional finance infrastructure, including the investment manager, the asset tokenization platform, the custodial bank(s), the independent auditor ensuring reporting accuracy, and the oracle provider.
+The Service Ecosystem module identifies the entities that make up the asset's tokenization infrastructure, along with its traditional finance infrastructure, including the investment manager, the asset tokenization platform, the custodial bank(s), the independent auditor, and the oracle provider.
 
-
+<div style={{textAlign: 'center'}}>
+<img
+    src="../../img/Products/VAO/serviceEcosystem.png"
+    alt="Service Ecosystem card Illustration"
+    width={300}
+/>
+</div>
 
 ## Token supply
 
